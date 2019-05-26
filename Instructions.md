@@ -18,5 +18,8 @@ Here is an example of a 12V power supply mounted on the cabinet bottom:
 ![Mounted 12V power supply](https://github.com/smyp/aggi/blob/master/doc/images/power_supply_12V_mounted.jpg)
 
 # Connectors
+Depending on the mounting point of the board in the backbox you will have to extend the GI lines. For this purpose you can create extension cables that will coneect to the existing J119, J120 and J121 connectors via a Z-connector.
+
+![11pin extension cable with Z-connector](https://github.com/smyp/aggi/blob/master/doc/images/cable_extension_11pin_with_zconnector.jpg)
 
 # Mounting
