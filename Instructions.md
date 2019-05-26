@@ -6,7 +6,7 @@
 
 ![Populated v1.0 PCB](https://github.com/smyp/aggi/blob/master/doc/images/pcb_v10_populated.jpg)
 
-Make sure to fix the broken connection from Q3 to Pin 3 on J120!
+On PCB v1.0 make sure to fix the broken connection from Q3 to Pin 3 on J120!
 
 ![v1.0 PCB Fix](https://github.com/smyp/aggi/blob/master/doc/images/pcb_v10_q3fix.jpg)
 
