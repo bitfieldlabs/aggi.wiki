@@ -14,7 +14,7 @@ On PCB v1.0 make sure to fix the broken connection from Q3 to Pin 3 on J120!
 The board needs to be supplied from an external power supply. Currently the firmware on the Arduino is hardcoded to operate with 12 volts. However, by design the board can operate from 8 to 14 volts.
 Make sure the power supply is powerful enough to drive all your lamps. With full lines (90 lamps) this can easily sum up to 5-8A!
 
-Here is an example of a 12V power supply mounted on the cabinet bottom:
+Here is an example of a 12V power supply mounted on the cabinet bottom. The 220V connect to the switch box in the front of the cabinet (after the switch!). The 12V output is wired to the Afterglow GI board in the backbox.
 ![Mounted 12V power supply](https://github.com/smyp/aggi/blob/master/doc/images/power_supply_12V_mounted.jpg)
 
 # Connectors
