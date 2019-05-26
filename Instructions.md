@@ -1,6 +1,8 @@
 # Building the PCB
 * Start with populating the SMD components
 * Do the connectors last
+* The schematic can be found [here in the repository](https://github.com/smyp/aggi/blob/master/afterglow_gi_nano/afterglow_gi_nano.pdf)
+* A BOM listing all components can be found [here](https://github.com/smyp/aggi/blob/master/afterglow_gi_nano/afterglow_gi_nano_bom.ods)
 
 ![Populated v1.0 PCB](https://github.com/smyp/aggi/blob/master/doc/images/pcb_v10_populated.jpg)
 
