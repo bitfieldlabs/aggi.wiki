@@ -18,8 +18,15 @@ Here is an example of a 12V power supply mounted on the cabinet bottom:
 ![Mounted 12V power supply](https://github.com/smyp/aggi/blob/master/doc/images/power_supply_12V_mounted.jpg)
 
 # Connectors
+To connect the board to the CPU bus you need to create a 34pin ribbon cable with 3 connectors. Two connectors go the the existing connectors on the CPU and PPD board, the third one extends to the Afterglow GI board.
+
+![Ribbon cable extension](https://github.com/smyp/aggi/blob/master/doc/images/pcb_v10_mounted_2.jpg)
+
 Depending on the mounting point of the board in the backbox you will have to extend the GI lines. For this purpose you can create extension cables that will coneect to the existing J119, J120 and J121 connectors via a Z-connector.
 
 ![11pin extension cable with Z-connector](https://github.com/smyp/aggi/blob/master/doc/images/cable_extension_11pin_with_zconnector.jpg)
 
 # Mounting
+The board can be mounted on the left side of the backbox.
+
+![Mounted board](https://github.com/smyp/aggi/blob/master/doc/images/pcb_v10_mounted_1.jpg)
